@@ -1,0 +1,972 @@
+[
+  {
+    "name": "Coconut Water",
+    "category": "Beverages",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Coffee",
+    "category": "Beverages",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Fruit Juice",
+    "category": "Beverages",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Green Tea",
+    "category": "Beverages",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Green Tea Bags",
+    "category": "Beverages",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Soft Drinks",
+    "category": "Beverages",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Tea Powder",
+    "category": "Beverages",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Canned Beans",
+    "category": "Canned",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Canned Corn",
+    "category": "Canned",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Canned Tuna",
+    "category": "Canned",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Tomato Puree",
+    "category": "Canned",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Butter",
+    "category": "Dairy & Eggs",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Cheese",
+    "category": "Dairy & Eggs",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Curd",
+    "category": "Dairy & Eggs",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Eggs",
+    "category": "Dairy & Eggs",
+    "categoryAlternatives": [
+      "Meat & Fish"
+    ],
+    "legacyQuantity": null,
+    "legacyStock": "In Stock 📈",
+    "legacyPantry": false
+  },
+  {
+    "name": "Ghee",
+    "category": "Dairy & Eggs",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Greek Yogurt",
+    "category": "Dairy & Eggs",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Milk",
+    "category": "Dairy & Eggs",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": "Half Stock 📉",
+    "legacyPantry": false
+  },
+  {
+    "name": "Paneer",
+    "category": "Dairy & Eggs",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Almonds",
+    "category": "Dry Fruits & Seeds",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": true
+  },
+  {
+    "name": "Cashews",
+    "category": "Dry Fruits & Seeds",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Chia",
+    "category": "Dry Fruits & Seeds",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Chia Seeds",
+    "category": "Dry Fruits & Seeds",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Flax Seeds",
+    "category": "Dry Fruits & Seeds",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Medjoul dates 260gm",
+    "category": "Dry Fruits & Seeds",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Peanuts",
+    "category": "Dry Fruits & Seeds",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Pumpkin Seeds",
+    "category": "Dry Fruits & Seeds",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Raisins",
+    "category": "Dry Fruits & Seeds",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Walnuts",
+    "category": "Dry Fruits & Seeds",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Frozen Corn",
+    "category": "Frozen",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Frozen Paratha",
+    "category": "Frozen",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Frozen Peas",
+    "category": "Frozen",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Ice Cream",
+    "category": "Frozen",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Apple",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Apples",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Banana",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Beans",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Brinjal",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Cabbage",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Capsicum",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Carrot",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Cauliflower",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Cherry Tomato",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": "200",
+    "legacyStock": "In Stock 📈",
+    "legacyPantry": true
+  },
+  {
+    "name": "Cucumber",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Desi Tomato",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": "500",
+    "legacyStock": "In Stock 📈",
+    "legacyPantry": true
+  },
+  {
+    "name": "Drumstick",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Mushroom",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Onion",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Orange",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Papaya",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Potato",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Red Bell pepper",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": "1",
+    "legacyStock": "In Stock 📈",
+    "legacyPantry": true
+  },
+  {
+    "name": "Red Onion",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": "500",
+    "legacyStock": "In Stock 📈",
+    "legacyPantry": true
+  },
+  {
+    "name": "Spinach",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Tomato",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Watermelon",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Yellow Bell pepper",
+    "category": "Fruits & Vegetables",
+    "categoryAlternatives": [],
+    "legacyQuantity": "1",
+    "legacyStock": "In Stock 📈",
+    "legacyPantry": true
+  },
+  {
+    "name": "Basmati Rice",
+    "category": "Grains & Bread",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Bread",
+    "category": "Grains & Bread",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Brown Rice",
+    "category": "Grains & Bread",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Multigrain Bread",
+    "category": "Grains & Bread",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Oats",
+    "category": "Grains & Bread",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Pasta",
+    "category": "Grains & Bread",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Poha",
+    "category": "Grains & Bread",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Ragi Flour",
+    "category": "Grains & Bread",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Rice",
+    "category": "Grains & Bread",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Vermicelli",
+    "category": "Grains & Bread",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Wheat Flour (Atta)",
+    "category": "Grains & Bread",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Whole Wheat Bread",
+    "category": "Grains & Bread",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Detergent Powder",
+    "category": "Home toiletries",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Dishwash Liquid",
+    "category": "Home toiletries",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Garbage Bags",
+    "category": "Home toiletries",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Handwash",
+    "category": "Home toiletries",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Shampoo",
+    "category": "Home toiletries",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Soap",
+    "category": "Home toiletries",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Toothbrush",
+    "category": "Home toiletries",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Toothpaste",
+    "category": "Home toiletries",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Chicken Breast",
+    "category": "Meat & Fish",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Chicken Breasts",
+    "category": "Meat & Fish",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Chicken Curry Cut",
+    "category": "Meat & Fish",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Fish (Rohu)",
+    "category": "Meat & Fish",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Fish (Salmon)",
+    "category": "Meat & Fish",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Mutton",
+    "category": "Meat & Fish",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Prawns",
+    "category": "Meat & Fish",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Coconut Oil",
+    "category": "Oil",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Mustard Oil",
+    "category": "Oil",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Olive Oil",
+    "category": "Oil",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Sunflower Oil",
+    "category": "Oil",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Chilli Sauce",
+    "category": "Sauce",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Mayonnaise",
+    "category": "Sauce",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Schezwan Sauce",
+    "category": "Sauce",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Soy Sauce",
+    "category": "Sauce",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Tomato Ketchup",
+    "category": "Sauce",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Biscuits",
+    "category": "Snacks",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Chips",
+    "category": "Snacks",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Chocolate",
+    "category": "Snacks",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Energy Bar",
+    "category": "Snacks",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Namkeen",
+    "category": "Snacks",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Peanut Butter",
+    "category": "Snacks",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Popcorn",
+    "category": "Snacks",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Black cardmom 20g",
+    "category": "Spices",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Cardamom",
+    "category": "Spices",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Chilli Powder",
+    "category": "Spices",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Cloves",
+    "category": "Spices",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Coriander Powder",
+    "category": "Spices",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Cumin Seeds",
+    "category": "Spices",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Garam Masala",
+    "category": "Spices",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Mace 20g",
+    "category": "Spices",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Mustard Seeds",
+    "category": "Spices",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Nutmeg 2 pieces",
+    "category": "Spices",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Pepper",
+    "category": "Spices",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Turmeric Powder",
+    "category": "Spices",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Beetroot",
+    "category": "Uncategorised",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Brown chana",
+    "category": "Uncategorised",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Chana Dal",
+    "category": "Uncategorised",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Daliya",
+    "category": "Uncategorised",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Dried Matar/Peas",
+    "category": "Uncategorised",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Kokum",
+    "category": "Uncategorised",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Rava",
+    "category": "Uncategorised",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Surmai Fish",
+    "category": "Uncategorised",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  },
+  {
+    "name": "Yogurt",
+    "category": "Uncategorised",
+    "categoryAlternatives": [],
+    "legacyQuantity": null,
+    "legacyStock": null,
+    "legacyPantry": false
+  }
+]
